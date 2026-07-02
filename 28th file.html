@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <style>
+        :root {
+            --primary-color: rgb(100, 255, 247);
+            --secondary-color: rgb(33, 142, 172);
+        }
+
+        .nav {
+            background-color: var(--primary-color);
+        }
+
+        .container {
+            background-color: var(--secondary-color);
+        }
+
+        ul li {
+            list-style: none;
+            padding: 35px;
+        }
+
+        ul {
+            display: flex;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <ul>
+            <li>home</li>
+            <li>about</li>
+            <li>contact</li>
+        </ul>
+    </div>
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Et corporis pariatur eligendi dolores quam quis, totam
+        earum. Incidunt, corporis? Quam nulla praesentium quae ratione sed tempore, exercitationem consectetur
+        distinctio eligendi ab dolor omnis iure corporis fugit unde nam odio amet recusandae. Repudiandae beatae, nemo
+        labore ullam modi facilis nostrum libero, repellat dignissimos tempore sunt dicta pariatur reprehenderit a fuga
+        iusto! Ex voluptates nostrum beatae voluptatum totam, ipsum quasi atque sapiente ullam laudantium neque unde eum
+        suscipit mollitia, modi incidunt vero tempora doloremque? Minima sit numquam repellendus voluptatum temporibus
+        tempora, iusto maxime provident debitis, omnis totam tenetur dignissimos quam. Possimus.
+    </div>
+</body>
+
+</html>
+<!-- by using :root u can pick ur primary and secondary colors and use them throughout your CSS. This makes it easier to maintain and update your color scheme in one place. -->
+<!-- U can override the variables in a specific section of your CSS by redefining them within a selector. This allows for flexibility in styling different parts of your website while keeping a consistent color scheme. -->

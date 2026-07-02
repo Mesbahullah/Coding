@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Media Querris</title>
+    <style>
+        body {
+            background-color: red;
+        }
+
+        @media screen and (max-width: 450px) {
+            body {
+                background-color: red;
+            }
+        }
+
+.boxes{
+    flex-direction: column;
+}
+
+        .boxes {
+            display: flex;
+        }
+
+        .box {
+            width: 350px;
+            height: 350px;
+            background-color: steelblue;
+            border: rgb(255, 94, 0);
+            padding: 5px;
+            margin: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="body">
+        Hey, my body is red.
+    </div>
+    <div class="boxes">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>
+<!-- Media queries are a feature in CSS that let you apply different styles depending on certain conditions, like the size of the screen or the type of device being used. They are mainly used to make websites responsive so that they look good on phones, tablets, and computers. -->
+
+<!-- For example, you can tell CSS to change the layout when the screen becomes smaller than a certain width. This is done using conditions like max-width or min-width. -->
+
+<!-- max-width means the styles will only apply when the screen is smaller than or equal to a specific size, while min-width means the styles apply when the screen is larger than or equal to a specific size. -->
+
+<!-- Inside a media query, you still write normal CSS, but it only works when the condition is true. -->
+<!-- Media queries are written in CSS using the keyword @media followed by a condition in parentheses, such as screen, print, max-width, min-width, orientation, or resolution. -->
+
+<!-- A screen media query is written as @media screen and is used for normal device screens like phones, tablets, and computers. -->
+
+<!-- A print media query is written as @media print and is used when a webpage is being printed. -->
+
+<!-- Width-based media queries are written as @media (max-width: value) or @media (min-width: value), and they control styles based on the width of the screen. -->
+
+<!-- An orientation media query is written as @media (orientation: portrait) or @media (orientation: landscape), and it changes styles depending on how the device is held. -->
+
+<!-- A resolution media query is written as @media (min-resolution: value), and it applies styles based on how sharp or high-quality the screen is. -->
+<!-- display: flex; makes a container a flexbox, which means its child elements are arranged in a row by default instead of stacking in a column. -->
+
+<!-- It also makes it easier to align and position items inside the container, like centering them or spacing them evenly. -->

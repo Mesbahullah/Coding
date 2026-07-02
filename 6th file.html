@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <!-- This is how u make forms in html. -->
+    <h1>This the 6th part where i will learn about html forms</h1>
+    <form action="backend.php">
+        <label for="name">Name</label>
+        <div>
+            <input type="text" name="MyName" id="name">
+        </div>
+        <br>
+        <div>
+            E-mail: <input type="email" name="myEmail">
+        </div>
+        <br>
+        <div>
+            Password: <input type="password" name="myPassword">
+        </div>
+        <br>
+        <div>
+            Birthday: <input type="date" name="myBirthday">
+        </div>
+        <br>
+        <div>
+            Bonus: <input type="number" name="myBonus" min="0" step="1">
+        </div>
+        <br>
+        <div>
+            Number: <input type="number" name="myNumber" min="0" step="1">
+        </div>
+        <br>
+        <div>
+            <label for="Are u eligible?"> Are u eligible?</label>
+            <input type="checkbox" name="MyEligibility" id="Are u eligible?" checked>
+        </div>
+        <br>
+        <div>
+            Gender:
+            Male <input type="radio" name="MyGender" value="Male">
+            Female <input type="radio" name="MyGender" value="Female">
+            Other <input type="radio" name="MyGender" value="Other">
+        </div>
+        <br>
+        <div>
+            Write about yourself: <br> </yourself:br><textarea name="myText" cols="30" rows="10"></textarea>
+        </div>
+        <br>
+        <div>
+            <label for="car"> Car </label>
+            <select name="myCar" id="car">
+                <option value="Lambo">Lambo</option>
+                <option value="Ferrari">Ferrari</option>
+                <option value="Porsche">Porsche</option>
+                <option value="buggati">Buggati</option>
+                <option value="Rols Royce">Rols Royce</option>
+            </select>
+            <br>
+        </div>
+        <br>
+        <div>
+            <input type="submit" value="Submit Now">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+
+</body>
+
+<!-- <form> tells the browser to send the data to backend.php when submitted. You can then use the data in backend.php, e.g., save it in a database or send an email. -->
+<!-- <input> takes user input. Types include text, password, email, number, date, submit, reset, etc. -->
+<!-- Radio buttons with the same name allow only one selection. If you want multiple selections, give them different names. -->
+<!-- <textarea> is for multi-line input. Use 'cols' to set width and 'rows' to set height (both numbers). -->
+<!-- <div> groups elements together, e.g., a heading and a paragraph. -->
+<!-- <submit> button sends the form; <reset> button clears all fields. -->
+<!-- Adding 'checked' to a checkbox or radio button makes it selected by default when the page loads. -->
+<!-- <label> defines a label for an input. The 'for' attribute must match the input's id. Clicking the label focuses the input. -->
+<!-- <select> creates a dropdown list. <option> defines each choice. The 'value' attribute is sent to the server when submitted. -->
+<!-- Example: <select name="myCar" id="car"> 
+       <option value="Lambo">Lambo</option> 
+       <option value="Ferrari">Ferrari</option> 
+       <option value="Porsche">Porsche</option> 
+       <option value="Buggati">Buggati</option> 
+       <option value="Rolls Royce">Rolls Royce</option> 
+     </select> 
+     If the user selects "Ferrari" and submits, the server gets myCar=Ferrari. -->
+<!-- Example for radio buttons: if male, female, and other have the same name, only one can be selected. -->
+<!-- The 'cols' and 'rows' attributes of <textarea> define its size. -->
+<!-- All user input data in a form is sent to backend.php when submitted, so you can use it for whatever you need (store, email, process, etc.). -->
+
+</html>

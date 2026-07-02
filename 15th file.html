@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Borders and Background</title>
+    <style>
+        #firstPara {
+            background-color: cyan;
+            height: 50px;
+            width: 300px;
+            /* U can edit ur borde sepretly like this */
+            border-color: red;
+            border-width: 15px;
+            border-style: double;
+            border-radius: 15px;
+        }
+
+        /* U can edit ur border all in one line like this ( except border-raius) */
+        #LoremPara {
+            border: 5px double red;
+            border-width: 15;
+        }
+
+        #fromChatgpt {
+            background-color: cyan;
+            height: 250px;
+            width: 300px;
+            border-top: 10px dotted black;
+            border-top-left-radius: 15px;
+        }
+
+        #TechPara {
+            color: whitesmoke;
+            height: 350px;
+            width: 500px;
+            background-image: url('https://images.wallpapersden.com/image/wxl-sasuke-uchiha-naruto_64145.jpg');
+            border: 5px solid red;
+            background-repeat: no-repeat;
+            background-position: center center;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>This is the Heaing </h1>
+    <p id="firstPara">This is the first Paragraph for borders and Background.</p>
+
+    <h1>This is a lorem Paragraph</h1>
+    <p id="LoremPara">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Rem, Lorem ipsum dolor sit amet.</p>
+
+    <h1>How internet can shape ur Futur</h1>
+    <p id="fromChatgpt">The internet is one of the most powerful tools in the world today. It allows people to
+        communicate, learn new skills, and share ideas instantly. For students, it opens the door to endless knowledge,
+        from coding to languages. However, it is important to use it wisely and not waste too much time on distractions.
+        When used correctly, the internet can help you build your future and achieve your goals 🚀</p>
+
+    <h1>Technology: Ur Key to sucsess</h1>
+    <p id="TechPara">Technology is changing the way we live and learn every day. It allows us to find information
+        quickly, communicate with people around the world, and develop new skills. For students, it can be a powerful
+        tool for learning and growth. However, it is important to use technology wisely and not get distracted. When
+        used correctly, it can help us become more productive and successful.</p>
+</body>
+
+</html>
+
+<!-- U can adjust how much space of background should be colord by the help of height. -->
+<!-- U can also specify how much width shall the command use. -->
+<!-- The border-width atrribute helps u to manipulate the width of ur border. -->
+<!-- the attribute border-style helps u to sepcify the style of ur border. -->
+<!-- U can change the border radius by the help of this attribute: border-radius and if the number of px is larg the border will look like a circle. -->
+<!-- U can give only to the top of ur text a border by the help of border-top, by changing the word top to left, right or bottom uc can give border to that place. -->
+<!-- U can edit the border radius wherever u want by the hep of border-bottom-left or right and border-top-left or right -->
+<!-- U can add an image to ur text bay using the attribute background-image. -->
+<!-- U can decide how many times should the img should be repeated or it shouldnt be repeated repeat= background-repeat ( u can decide should it be repeated on y or x ). -->
+ <!-- U can manipulate the img's position by the help of this attribute: background-position, u can do it by words: center top or by number 45px -->

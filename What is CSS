@@ -1,0 +1,57 @@
+What is CSS?
+CSS stands for Cascading Style Sheets.
+If HTML is the Lego bricks (the structure), CSS is the colors, decorations, and designs that make the website look nice.
+CSS doesn’t change the content; it changes the way content looks: color, size, spacing, fonts, borders, and even animation.
+
+Think of it like this: you have a Lego tower (HTML), but it’s plain gray. CSS adds:
+
+Red bricks for roofs
+Blue bricks for walls
+Tiny flowers, windows, and decorations
+Flags that move on top of towers
+
+Without CSS, your website works, but it looks boring and plain.
+
+How CSS works
+
+CSS works with three main parts: Selector, Property, and Value.
+
+1. Selector
+The selector is what you want to style.
+It points to an element in your HTML that you want to change.
+In the Lego analogy: it’s like choosing which brick you want to paint or decorate.
+2. Property
+Property is what aspect of the element you want to change.
+Examples: color, size, background, border, spacing.
+In Lego terms: property is the feature you want to modify—like “make it red” or “make it taller.”
+3. Value
+Value is how you want to change that property.
+Examples: red, 20 pixels, bold, 50% opacity.
+In Lego terms: value is the exact color, height, or style you choose for the brick.
+Other CSS Concepts
+Classes and IDs
+Classes → decorate groups of bricks at once (like painting all windows blue).
+IDs → decorate a single brick (like painting one special door red).
+Cascading
+CSS works in layers.
+If multiple styles apply, the last rule usually wins, like deciding the final color of a brick after all decisions.
+Box Model
+Every element is like a box.
+It has:
+Content → the text or image inside
+Padding → space inside the box around content
+Border → the edge around the box
+Margin → space outside the box between boxes
+Think of it like a Lego brick with extra padding inside, a border frame, and space around it.
+Pseudo-classes / Pseudo-elements
+Special effects for certain situations.
+Example: when you hover over a button, it changes color.
+Lego analogy: maybe the flag on top waves only when the sun hits it (a special effect).
+
+💡 Summary with Lego analogy:
+
+HTML	CSS	Analogy
+Structure (what it is)	Style (how it looks)	Lego bricks vs paint/decorations
+Heading, Paragraph, Image	Color, Font, Size, Border	Tower, Window, Tree → paint, stickers, decorations
+Elements	Properties and Values	Brick features and designs
+Selector	Choose which brick to style	Pointing to the brick you want to paint

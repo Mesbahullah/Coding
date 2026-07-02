@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            border: 2px solid #000;
+            background-color: blue;
+            display: inline-block;
+            /* Change this to block, inline, or none to see the effect */
+        }
+
+        .box1 {
+            display: none;
+            /* This will hide the element and its space also, but if u use visiblity: hidden; the content will be hidden but the space will still be occupied */
+        }
+
+        #sp {
+            display: block;
+            /* This will make the span behave like a block element */
+            margin-top: 20px;
+            /* Now you can apply margin */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        i am a box
+    </div>
+    <div class="box box1">
+        and also a nice box
+    </div>
+    <span id="sp">
+        I am a very great web developer.
+    </span>
+</body>
+
+</html>
+<!-- if u want to set margin/padding or smth else, for an inline element, you can use the display property to change 
+it to block or inline-block. This will allow you to apply margin and padding as needed. -->
+<!-- The same goes for width and height. By default, inline elements do not respect width and height properties, but
+  changing their display property to block or inline-block will allow you to set these properties as well. -->
+<!-- by the help of flex u can also set the width and height of an inline element. Flexbox is a powerful layout model 
+that
+allows you to create flexible and responsive layouts. By using flex properties, you can control the size and
+alignment of elements within a container, including inline elements. -->
+<!-- by the help of grid u can also set the width and height of an inline element. CSS Grid is another powerful layout 
+system that allows you to create complex and responsive designs. By defining grid containers and grid items, you can 
+control the placement, size, and alignment of elements, including inline elements, within a grid structure. -->

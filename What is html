@@ -1,0 +1,38 @@
+HTML is like Lego bricks – a full explanation
+
+Imagine you’re building a big Lego city. You have all kinds of bricks: walls, doors, windows, roads, towers, even tiny trees.
+
+HTML = the Lego bricks themselves.
+Each brick has a specific purpose.
+Some bricks are for headings (like big towers that stand out).
+Some are for paragraphs (regular blocks that fill space).
+Some are for images (special bricks that show pictures).
+Some are for links (little bridges that connect one part of the city to another).
+
+Without these bricks, your city can’t exist. Similarly, without HTML, a website has no structure—nothing to display.
+
+How HTML elements work
+Just like Lego bricks, HTML has different types.
+Some bricks are large and important, like headings.
+Some bricks are smaller details, like a line break or a bold word.
+You can stack and combine them in many ways to create a full website.
+Tags = the shape of the Lego bricks.
+A tag tells the browser what type of brick it is.
+For example, one tag might mean “this brick is a wall” (paragraph), another tag might mean “this brick is a tower” (heading).
+Attributes = special instructions for bricks.
+Some bricks have stickers or colors that give extra info.
+For example, an image brick might have a sticker saying “this shows a tree picture” or “this is a clickable link to another city.”
+The bigger picture: HTML, CSS, and JavaScript
+HTML = Lego bricks → builds the skeleton and structure of your city.
+CSS = decorations, colors, and stickers → makes the city look nice. Without CSS, your city would be plain gray bricks.
+JavaScript = motors, moving parts, secret tunnels → makes the city interactive. Maybe a bridge moves, doors open automatically, or lights blink.
+Why this analogy is useful
+You can visualize a website as a real thing you’re building.
+Shows the difference between structure (HTML), style (CSS), and behavior (JavaScript) clearly.
+Helps you remember what each HTML element does—each brick has a purpose, and they all work together to form something bigger.
+
+💡 Extra tip: Think of each webpage like a Lego project kit.
+
+The instructions are your HTML code.
+If you skip bricks, your city will be missing walls or towers (missing elements).
+If you only have HTML but no CSS or JS, the city works, but it looks plain and doesn’t move.

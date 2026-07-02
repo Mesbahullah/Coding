@@ -1,0 +1,251 @@
+🌐 HTML Basics (Pure HTML Notes)
+
+📌 Before the HTML Starts
+
+<!DOCTYPE html>` → tells the browser: this is an "HTML5 document".
+
+---
+
+🧱 Basic Structure of a Website
+
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+</body>
+</html>
+```
+
+<html> → Root element (everything is inside this)
+ lang="en"` → language of the website (you can change it, e.g., "de")
+
+---
+
+🧠 <head> Section (Behind the Scenes)
+
+ Starts with <head> and ends with </head>
+ Contains "info ABOUT the website", not visible content
+
+Important things inside <head>:
+
+<meta charset="UTF-8"> → supports most characters (important for different languages)
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> → makes website responsive (works on phones, tablets, etc.)
+ <title> → shows the name in the browser tab
+
+---
+
+🖥️ <body> Section (What Users See)
+
+Starts with `<body>` and ends with </body>
+Contains everything visible (text, images, buttons, etc.)
+
+---
+
+📝 Text Elements
+
+🔹 Headings
+
+html
+<h1>Biggest</h1> → <h6>Smallest</h6>
+
+
+🔹 Paragraph
+
+html
+<p>Normal text here</p>
+
+🔹 Text Styling
+
+<strong> → bold
+<em> → italic
+
+---
+
+🔧 Basic Tags
+
+<br> → new line (self-closing)
+<hr> → horizontal line
+
+---
+
+🖼️ Images
+
+html
+<img src="image.jpg" alt="description">
+
+src → image link
+alt → text if image doesn't load (VERY important!)
+
+---
+
+🔗 Links
+
+html
+<a href="https://example.com">Click me</a>
+
+
+href → where the link goes
+
+👉 Open in New Tab
+
+html
+<a href="..." target="_blank">Click</a>
+
+---
+
+📋 Lists
+
+🔹 Unordered List (dots)
+
+html
+<ul>
+  <li>Item</li>
+</ul>
+
+🔹 Ordered List (numbers or letters)
+
+html
+<ol type="A">
+  <li>Item</li>
+</ol>
+
+type="A" → A, B, C instead of 1, 2, 3
+
+---
+
+## 📊 Tables
+
+html
+<table>
+  <tr>
+    <th>Header</th>
+    <th>Header</th>
+  </tr>
+  <tr>
+    <td>Data</td>
+    <td>Data</td>
+  </tr>
+</table>
+
+<tr> → row
+<th> → header cell
+<td> → normal cell
+
+---
+
+📥 Forms (User Input)
+
+html
+<form action="server.php">
+
+action → where the data goes (server, e.g., PHP)
+
+🔹 Input
+
+html
+<input type="text">
+
+Types: text, email, password, number, checkbox, radio, date
+
+### 🔹 Label
+
+html
+<label for="name">Name</label>
+<input id="name">
+
+for must match id
+
+🔹 Textarea
+
+html
+<textarea rows="4" cols="30"></textarea>
+
+Multi-line text
+
+🔹 Dropdown
+
+html
+<select>
+  <option value="1">Option 1</option>
+</select>
+
+---
+
+📦 Block vs Inline Elements
+
+🔹 Block Elements
+
+Take full width
+Start on a new line
+Examples:<div>, <p>, <h1>, <ul>
+
+🔹 Inline Elements
+
+Only take needed width
+Stay in the same line
+Examples: <span>, <a>, <strong>, <em>
+
+---
+
+🧩 Div + Attributes
+
+🔹 <div>
+
+Used to group elements
+Block element
+
+🆔 id vs class
+
+id → Unique (ONLY once!)
+
+html
+<div id="Nika"></div>
+
+class → Can be reused
+
+html
+<div class="Zoan"></div>
+
+---
+
+🧩 HTML Entities
+
+HTML entities → used for characters that can't be typed directly
+&nbsp; → extra space (not ignored by browser)
+&lt;....&gt; → shows  > in the browser instead of being treated as a tag
+
+---
+
+🧩 Semantic vs Non-Semantic Elements
+
+Semantic elements → give meaning to the content, help the browser understand it
+Non-semantic elements → don't give meaning
+
+Important Semantic Tags:
+
+article, section, aside, details, summary, header, footer, nav, main, mark, figure, figcaption, time
+
+🔹 Notes on Key Semantic Elements:
+
+<article>` → self-contained content
+<section>` → groups related content
+<h1>-<h6>` → headings <p> → paragraph text <details> → collapsible content
+<summary>` → title of collapsible content inside <details>
+<figure>` → represents media (image, illustration, diagram)
+<figcaption> → caption or description inside <figure>
+<footer> → page or section footer (author info, copyright, links)
+<header> → page or section header (title, logo, navigation)
+<main> → main content of the page (only one per page)
+<nav> → navigation links (menu, table of contents)
+<mark> → highlights text for emphasis
+<time> → represents date or time
+<form> → collects user input (text fields, buttons, checkboxes, etc.)
+
+---
+
+⚡ Small Fixes You Should Know
+
+tag 🏷️ multiplied ✖️ by number 🔢 → equals the amount of the tag 📊
+

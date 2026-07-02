@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specifity</title>
+    <style>
+        h1{
+            color: green;
+        }
+
+        .yellow{
+            color: aqua;
+        }
+
+        .cred{
+            color: red;
+        }
+
+        .cpurple{
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1 class="yellow cred cpurple">Specifities in CSS</h1>
+    </div>
+</body>
+
+</html>
+<!-- the color of the headding will be purple because the class cpurple is the last one in the list of h1 
+classes and it will override the previous ones.But herefor the all of the properties should have the same selector 
+type. If the selector types are different then the one with the higher specificity will be applied. -->
+<!-- If the selector types are different then the one with the higher specificity will be applied. It means we have to
+calculate the specificity of each selector. -->
+<!-- Universal selector (*) has the lowest specidity which is 0. -->
+<!-- Element selector (h1, h2, h3, p, div) has a specificity of 1. -->
+<!-- Class selector (.class) has a specificity of 10. -->
+<!-- ID selector (#id) has a specificity of 100. -->
+<!-- Inline styles have a specificity of 1000. -->
+<!-- If u add more classes to the selector then the specificity will increase by 10 for each class. For example, if 
+you have a selector with 3 classes, the specificity will be 30. -->
+<!-- By using !important, you can override the specificity of a selector. The !important rule will make the property 
+value to be applied no matter what the specificity of the selector is. But it is not recommended to use !important 
+because it can make your code hard to maintain and debug. It is better to use more specific selectors instead of 
+using !important. -->
